@@ -127,23 +127,23 @@
   },
   {
     "date": "2026-12-16",
-    "kospi_index": "5,010.04",
-    "kospi_change": "-2.36%",
-    "kosdaq_index": "740.52",
-    "kosdaq_change": "+0.86%",
+    "kospi_index": "5,039.69",
+    "kospi_change": "+0.59%",
+    "kosdaq_index": "732.52",
+    "kosdaq_change": "-1.08%",
     "top_searched": [
       "삼성전자",
       "SK하이닉스",
-      "레인보우로보틱스",
+      "NAVER",
       "안랩",
-      "NAVER"
+      "삼성전기"
     ],
     "top_volume": [
+      "KBI동양철관",
       "삼성전자",
-      "더즌",
+      "SFA반도체",
       "엔키화이트햇",
-      "우리금융지주",
-      "원익홀딩스"
+      "미래에셋벤처투자"
     ]
   }
 ]
